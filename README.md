@@ -1,19 +1,22 @@
 # Hi, I'm Michal Černý
 
-🎯 Junior Java / Full-Stack Developer  
-📍 Czech Republic, Pilsen
+💻 Java & Web Applications | Spring Boot • REST APIs • SQL • Learning by Building
 
-🔄 Career transition into IT over the last few years  
-🚀 Currently building real-world applications with Spring Boot & React
+📍 Czech Republic, Pilsen,
+
+🔄 Career transition into IT over the last few years
+
+🚀I build small-scale applications mainly in Java and Spring Boot to understand how systems work end-to-end — from API design and data persistence to validation, security and real-world behavior.
+My background outside IT taught me to approach problems analytically and focus on reliability, clarity and maintainability.
 
 ---
 
 ## 🔎 My Journey Into IT
 
-My path to software development was not linear.
+My path into IT and application development was not linear.
 
-I started my career in a technical and logistics environment, where I worked as a team leader responsible for operations, planning and daily coordination between warehouse and production.  
-While working with ERP systems and internal tools, I became increasingly interested in **how these systems actually work underneath** — how data flows, how applications communicate, and why certain solutions are designed the way they are.
+I previously worked in a technical logistics environment, where I was responsible for operations and coordination. 
+That experience led me to become interested in how business systems actually function underneath — how data flows, how applications communicate and how reliable solutions are designed.
 
 That curiosity gradually turned into a decision to change careers.
 
